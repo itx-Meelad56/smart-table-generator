@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 380px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+  color: #fff;
+}
+
+.card h1 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 6px;
+}
+
+.card p {
+  text-align: center;
+  font-size: 14px;
+  opacity: 0.85;
+  margin-bottom: 25px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.field input {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.field input:focus {
+  box-shadow: 0 0 0 2px #00eaff;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 13px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #00eaff, #0072ff);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 234, 255, 0.4);
+}
+
+.output {
+  margin-top: 25px;
+}
+
+.output h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.table-box {
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  padding: 15px;
+  min-height: 120px;
+  overflow-y: auto;
+}
+
+.hint {
+  font-size: 13px;
+  opacity: 0.7;
+  text-align: center;
+  margin-top: 35px;
+}
+
+
+.table-row {
+    background: rgba(255,255,255,0.1);
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.table-row:hover {
+    background: rgba(255,255,255,0.2);
+    transform: scale(1.02);
+}

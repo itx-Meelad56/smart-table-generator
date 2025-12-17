@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Smart Table Generator</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="app">
+        <div class="card">
+            <h1>🔢 Smart Table Generator</h1>
+            <p>Create multiplication tables instantly</p>
+
+            <div class="field">
+                <label>Number</label>
+                <input type="number" placeholder="e.g. 5" id="tableNumber">
+            </div>
+
+            <div class="field">
+                <label>Upto</label>
+                <input type="number" placeholder="e.g. 10" id="uptoNumber">
+            </div>
+
+            <button class="btn">
+                <span id="btn">Generate Table</span>
+            </button>
+
+            <div class="output">
+                <h3>Result</h3>
+                <div class="table-box">
+                    <p id="result" class="hint">Your table will appear here ✨</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
